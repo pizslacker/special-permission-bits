@@ -1,5 +1,5 @@
 # special-permission-bits
-C program that demonstrates how to set and modify the special permission bits(SetUID, SetGID, and the Sticky Bit).
+Example C program that demonstrates how to set and modify Linux special permission bits (SetUID, SetGID, and the Sticky Bit).
 
 Documentation resources on this subject can be found on any Linux system by running:
 ```bash
